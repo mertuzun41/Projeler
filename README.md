@@ -47,7 +47,7 @@ Proje sayfalarında yayımlanan dosyalar, kişisel katkım ve test kapsamı ayr�
 
 ## Deneyim ve Başarılar
 
-- **DYROBX Robotik:** Ağustos 2026'dan itibaren gömülü donanım geliştirme stajı; TÜBİTAK 1507 kapsamındaki donanım ve PCB çalışmalarına katkı.
+- **DYROBX Robotik:** Ağustos 2026'dan itibaren yarı zamanlı gömülü donanım geliştirme; TÜBİTAK 1507 kapsamındaki donanım ve PCB çalışmalarına katkı.
 - **Sarsılmaz İHA Takımı:** Eylül 2024'ten itibaren Elektronik Takım Kaptanı.
 - **Tekom Savunma:** Temmuz-Ağustos 2026 elektronik tasarım stajı; kart geliştirme, FDU test düzeneği, ESD ve CE102 EMC test çalışmaları.
 - **MDS Motor:** Temmuz-Ağustos 2025 Ar-Ge stajı; kart montajı, ölçüm ve fonksiyon testleri.

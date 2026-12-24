@@ -4,7 +4,7 @@
 
 A portfolio of my projects in electronic hardware, power electronics, embedded systems, and UAV avionics.
 
-I am a fourth-year Electronics and Communications Engineering student at Kocaeli University. As Electronics Captain of the Sarsılmaz UAV Team, I work on avionics architecture, power distribution, board design, and system integration. I am the project lead for a TÜBİTAK 2209-A-funded 4-in-1 ESC project.
+I am a fourth-year Electronics and Communications Engineering student at Kocaeli University. As Electronics Team Captain of the Sarsılmaz UAV Team, I work on avionics architecture, power distribution, board design, and system integration. I am the project lead for a TÜBİTAK 2209-A-funded 4-in-1 ESC project.
 
 ## CV and Portfolio
 
@@ -15,7 +15,7 @@ I am a fourth-year Electronics and Communications Engineering student at Kocaeli
 
 ## Sarsılmaz UAV Team
 
-The introduction presentation of the Sarsılmaz UAV Team, where I serve as Electronics Captain, provides an overview of the team structure, competition history, aircraft, and mechanical and electronic development work.
+The introduction presentation of the Sarsılmaz UAV Team, where I serve as Electronics Team Captain, provides an overview of the team structure, competition history, aircraft, and mechanical and electronic development work.
 
 | Document | View | Download |
 |---|---|---|
@@ -45,7 +45,6 @@ Each project page describes the published files, my contribution, and the test s
 
 ## Experience and Achievements
 
-- **DYROBX Robotics:** Embedded hardware development internship since August 2026; contributions to hardware and PCB work under TÜBİTAK 1507.
 - **Sarsılmaz UAV Team:** Electronics Team Captain since September 2024.
 - **Tekom Savunma:** Electronics design internship, July-August 2026; board development, an FDU test setup, and ESD and CE102 EMC test work.
 - **MDS Motor:** R&D internship, July-August 2025; board assembly, measurements, and functional testing.
@@ -53,4 +52,4 @@ Each project page describes the published files, my contribution, and the test s
 
 ## Contact
 
-[Mert Uzun - LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308) | [Email](mailto:mertuzun2004@gmail.com)
+[Mert Uzun - LinkedIn](https://www.linkedin.com/in/mertuzun41/) | [Email](mailto:mertuzun2004@gmail.com)

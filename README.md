@@ -4,7 +4,7 @@
 
 Elektronik donanım, güç elektroniği, gömülü sistemler ve İHA aviyonikleri alanlarında geliştirdiğim projelerin portfolyosu.
 
-Kocaeli Üniversitesi Elektronik ve Haberleşme Mühendisliği 4. sınıf öğrencisiyim. Sarsılmaz İHA Takımı'nda Elektronik Kaptanı olarak aviyonik mimari, güç dağıtımı, kart tasarımı ve sistem entegrasyonu çalışmalarını yürütüyorum. TÜBİTAK 2209-A destekli 4-in-1 ESC projesinin yürütücüsüyüm.
+Kocaeli Üniversitesi Elektronik ve Haberleşme Mühendisliği 4. sınıf öğrencisiyim. Sarsılmaz İHA Takımı'nda Elektronik Takım Kaptanı olarak aviyonik mimari, güç dağıtımı, kart tasarımı ve sistem entegrasyonu çalışmalarını yürütüyorum. TÜBİTAK 2209-A destekli 4-in-1 ESC projesinin yürütücüsüyüm.
 
 ## CV ve Portfolyo
 
@@ -15,7 +15,7 @@ Kocaeli Üniversitesi Elektronik ve Haberleşme Mühendisliği 4. sınıf öğre
 
 ## Sarsılmaz İHA Takımı
 
-Elektronik Kaptanı olarak görev aldığım Sarsılmaz İHA Takımı'nın tanıtım sunumu; takım yapısı, yarışma geçmişi, geliştirilen araçlar ve mekanik/elektronik çalışmalarına genel bakış sunar.
+Elektronik Takım Kaptanı olarak görev aldığım Sarsılmaz İHA Takımı'nın tanıtım sunumu; takım yapısı, yarışma geçmişi, geliştirilen araçlar ve mekanik/elektronik çalışmalarına genel bakış sunar.
 
 | Belge | Görüntüle | İndir |
 |---|---|---|
@@ -47,7 +47,6 @@ Proje sayfalarında yayımlanan dosyalar, kişisel katkım ve test kapsamı ayr�
 
 ## Deneyim ve Başarılar
 
-- **DYROBX Robotik:** Ağustos 2026'dan itibaren yarı zamanlı gömülü donanım geliştirme; TÜBİTAK 1507 kapsamındaki donanım ve PCB çalışmalarına katkı.
 - **Sarsılmaz İHA Takımı:** Eylül 2024'ten itibaren Elektronik Takım Kaptanı.
 - **Tekom Savunma:** Temmuz-Ağustos 2026 elektronik tasarım stajı; kart geliştirme, FDU test düzeneği, ESD ve CE102 EMC test çalışmaları.
 - **MDS Motor:** Temmuz-Ağustos 2025 Ar-Ge stajı; kart montajı, ölçüm ve fonksiyon testleri.
@@ -55,5 +54,5 @@ Proje sayfalarında yayımlanan dosyalar, kişisel katkım ve test kapsamı ayr�
 
 ## İletişim
 
-[Mert Uzun - LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308) | [E-posta](mailto:mertuzun2004@gmail.com)
+[Mert Uzun - LinkedIn](https://www.linkedin.com/in/mertuzun41/) | [E-posta](mailto:mertuzun2004@gmail.com)
 

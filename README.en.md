@@ -4,18 +4,18 @@
 
 A portfolio of my projects in electronic hardware, power electronics, embedded systems, and UAV avionics.
 
-I am a fourth-year Electronics and Communications Engineering student at Kocaeli University. As Electronics Team Captain of the Sarsılmaz UAV Team, I work on avionics architecture, power distribution, board design, and system integration. I am the project lead for a TÜBİTAK 2209-A-funded 4-in-1 ESC project.
+I am a fourth-year Electronics and Communications Engineering student at Kocaeli University. As Electronics Team Lead of the Sarsılmaz UAV Team, I work on avionics architecture, power distribution, board design, and system integration. I am the project lead for a TÜBİTAK 2209-A-funded 4-in-1 ESC project.
 
 ## CV and Portfolio
 
 | Document | View | Download |
 |---|---|---|
-| CV | [PDF](Mert_Uzun_CV.pdf) | [Download](Mert_Uzun_CV.pdf?raw=1) |
+| CV | [PDF](Mert_Uzun_EN_CV.pdf) | [Download](Mert_Uzun_EN_CV.pdf?raw=1) |
 | Engineering project portfolio | [PDF](Mert_Uzun_Muhendislik_Portfolyo.pdf) | [Download](Mert_Uzun_Muhendislik_Portfolyo.pdf?raw=1) |
 
 ## Sarsılmaz UAV Team
 
-The introduction presentation of the Sarsılmaz UAV Team, where I serve as Electronics Team Captain, provides an overview of the team structure, competition history, aircraft, and mechanical and electronic development work.
+The introduction presentation of the Sarsılmaz UAV Team, where I serve as Electronics Team Lead, provides an overview of the team structure, competition history, aircraft, and mechanical and electronic development work.
 
 | Document | View | Download |
 |---|---|---|
@@ -46,7 +46,7 @@ Each project page describes the published files, my contribution, and the test s
 
 ## Experience and Achievements
 
-- **Sarsılmaz UAV Team:** Electronics Team Captain since September 2024.
+- **Sarsılmaz UAV Team:** Electronics Team Lead since September 2024.
 - **Tekom Savunma:** Electronics design internship, July-August 2026; board development, an FDU test setup, and ESD and CE102 EMC test work.
 - **MDS Motor:** R&D internship, July-August 2025; board assembly, measurements, and functional testing.
 - **Team achievements:** TEKNOFEST 2026 Swarm UAV Most Original Design Award, fifth place at METU VTOL, and 14th overall at RoboNation SUAS.

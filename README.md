@@ -27,6 +27,7 @@ Elektronik Takım Kaptanı olarak görev aldığım Sarsılmaz İHA Takımı'nı
 
 | Proje | Odak | Mevcut kapsam |
 |---|---|---|
+| [Batarya Şarj ve Kapasite Analiz Sistemi](https://github.com/mertuzun41/Batarya-Sarj-ve-Kapasite-Analiz-Sistemi) | BQ25798 buck-boost şarj, ESP32-S3, kontrollü deşarj ve Wi-Fi izleme | Dört katmanlı PCB ve üretim dosyaları hazır; dizgi yapılmadı, yazılım yalnızca benzetimde denendi |
 | [Filament Kalınlığı Ölçüm Sensör Kartı](https://github.com/mertuzun41/Filament-Kalinligi-Sensor-Karti) | ESP32-C3, Hall sensörü, 12 bit ADC ve RS485 | PCB tasarımı, üretimi ve komponent dizgisi tamamlandı; kart çalışır duruma getirildi |
 | [4-in-1 ESC - TÜBİTAK 2209-A](https://github.com/mertuzun41/4in1-ESC-tubitak-2209) | 6S LiPo, dört BLDC motor, entegre 5 V/12 V regülasyon ve akım ölçümü | Tasarım ve geliştirme aşamasında; ön şematik ve proje raporu |
 | [Kestirimci Motor Sağlık İzleme](https://github.com/mertuzun41/motor-saglik-izleme) | ESP32-S3, sensör verileri, motor kontrolü ve WebSocket arayüzü | PCB üretimi, donanım-yazılım entegrasyonu ve prototip testleri gerçekleştirildi |

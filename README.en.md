@@ -25,6 +25,7 @@ The introduction presentation of the Sarsılmaz UAV Team, where I serve as Elect
 
 | Project | Focus | Current scope |
 |---|---|---|
+| [Battery Charging and Capacity Analysis System](https://github.com/mertuzun41/Batarya-Sarj-ve-Kapasite-Analiz-Sistemi/blob/main/README.en.md) | BQ25798 buck-boost charging, ESP32-S3, controlled discharge, and Wi-Fi monitoring | Four-layer PCB and manufacturing files completed; not yet assembled, firmware tested only in simulation |
 | [Filament Thickness Measurement Sensor Board](https://github.com/mertuzun41/Filament-Kalinligi-Sensor-Karti/blob/main/README.en.md) | ESP32-C3, Hall sensor, 12-bit ADC, and RS485 | PCB design, fabrication, and component assembly completed; the board is operational |
 | [4-in-1 ESC - TÜBİTAK 2209-A](https://github.com/mertuzun41/4in1-ESC-tubitak-2209/blob/main/README.en.md) | 6S LiPo, four BLDC motors, integrated 5 V/12 V regulation, and current sensing | Design and development in progress; preliminary schematics and project report |
 | [Predictive Motor Health Monitoring](https://github.com/mertuzun41/motor-saglik-izleme/blob/main/README.en.md) | ESP32-S3, sensor data, motor control, and a WebSocket interface | PCB fabrication, hardware/software integration, and prototype testing completed |
